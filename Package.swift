@@ -17,11 +17,11 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PSPDFKit",
-            url: "https://my.nutrient.io/pspdfkit-xcframework-27.2.0.zip",
-            checksum: "df0238ef77a029be7ba01784df96ab1a004ff814cc4bfa7a9ac36ea9c65910d4"),
+            url: "https://my.nutrient.io/pspdfkit-xcframework-27.3.0.zip",
+            checksum: "dd005cf767d23982695ae1627eb3e8c8bc85813ff3ec66f873055b76f03e19b2"),
         .binaryTarget(
             name: "PSPDFKitUI",
-            url: "https://my.nutrient.io/pspdfkitui-xcframework-27.2.0.zip",
-            checksum: "beb75a61bce23c9dfec0475e40c9ebb72c3a7ce9792daeb06afd3392a9ae4647"),
+            url: "https://my.nutrient.io/pspdfkitui-xcframework-27.3.0.zip",
+            checksum: "8626ec11de460597a49ed411ace0d24d080ba1de55970f494eaeed65a35aa9d5"),
     ]
 )
